@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven Bookstore - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <img src="logo-midnight-manuscript.png" alt="Book Haven Bookstore Logo" class="logo-img">
+            <h1>Gallery</h1>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="gallery-header">
+            <div>
+                <h2>Our Collection</h2>
+                <p>Browse our selection of books, magazines, and exclusive merchandise.</p>
+            </div>
+            <button type="button" class="view-cart-button">View Cart</button>
+        </div>
+
+        <!-- Products Table (3x3) -->
+        <table class="gallery-table">
+            <!-- Row 1: Books -->
+            <tr>
+                <td>
+                    <img src="brie-mine-4ever.png" alt="Brie Mine 4Ever book">
+                    <h3>Brie Mine 4Ever</h3>
+                    <p>A delightful book for cheese lovers. Indulge in stories and recipes that celebrate the art of cheese-making and culinary creativity.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="glory-riders.png" alt="Glory Riders book">
+                    <h3>Glory Riders</h3>
+                    <p>An exciting book about bikers. Follow the adventures of motorcycle enthusiasts as they journey through breathtaking landscapes.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="sorcerers-shadowed-chronicles.png" alt="Sorcerer's Shadowed Chronicles book">
+                    <h3>Sorcerer's Shadowed Chronicles</h3>
+                    <p>A captivating fantasy book. Enter a world of magic, mystery, and epic battles between light and darkness.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+            </tr>
+
+            <!-- Row 2: Magazines -->
+            <tr>
+                <td>
+                    <img src="ball-magazine.png" alt="Ball magazine">
+                    <h3>Ball Magazine</h3>
+                    <p>A magazine about pickleball. Stay updated on the latest trends, techniques, and tournaments in this fast-growing sport.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="travel-magazine.png" alt="Travel magazine">
+                    <h3>Travel Magazine</h3>
+                    <p>A magazine for travelers. Discover hidden gems, travel tips, and stunning photography from around the world.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="eat-magazine.png" alt="Eat magazine">
+                    <h3>Eat. Magazine</h3>
+                    <p>A magazine for foodies. Explore delicious recipes, restaurant reviews, and culinary trends from top chefs.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+            </tr>
+
+            <!-- Row 3: Merchandise -->
+            <tr>
+                <td>
+                    <img src="tote-bag.png" alt="Book Haven tote bag">
+                    <h3>Canvas Tote Bag</h3>
+                    <p>A canvas tote bag with black lettering that says "ALL I DO IS READ READ READ". Perfect for carrying your favorite books!</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="notebook.png" alt="Book Haven notebook">
+                    <h3>Book Haven Notebook</h3>
+                    <p>A stylish notebook with text on the cover that says "Book Haven Bookstore". Ideal for jotting down reading notes and ideas.</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="stickers.png" alt="Book Haven sticker set">
+                    <h3>Sticker Set</h3>
+                    <p>A set of four Book Haven Bookstore stickers that promote reading. Decorate your laptop, water bottle, or journal!</p>
+                    <button type="button" class="add-to-cart-button">Add to Cart</button>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-newsletter">
+            <h3>Sign up for our Newsletter</h3>
+            <form class="newsletter-form">
+                <input type="email" id="footer-email" name="email" placeholder="Your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+                <div class="social-links">
+            <a href="https://facebook.com" aria-label="Facebook"><i class="fab fa-facebook"></i> Facebook</a>
+            <a href="https://instagram.com" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i> Twitter</a>
+            <a href="https://youtube.com" aria-label="YouTube"><i class="fab fa-youtube"></i> YouTube</a>
+        </div>
+
+        <nav class="footer-nav">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="copyright">
+            <p>&copy; 2024 Book Haven Bookstore. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items-list">
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="modal-buttons">
+                <button type="button" id="clear-cart-btn" class="modal-btn clear-btn">Clear Cart</button>
+                <button type="button" id="process-order-btn" class="modal-btn process-btn">Process Order</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
